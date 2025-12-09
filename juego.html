@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Juego</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <style>
+        .detail-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            color: white;
+        }
+
+        .game-header {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .game-cover {
+            flex-shrink: 0;
+        }
+
+        .game-cover img {
+            width: 264px;
+            height: 374px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+        }
+
+        .game-info {
+            flex: 1;
+        }
+
+        .game-title {
+            font-size: 42px;
+            color: #FF00FF;
+            margin: 0 0 10px 0;
+        }
+
+        .game-meta {
+            color: #888;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .game-rating {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 20px 0;
+            padding: 20px;
+            background: #1a1a1a;
+            border-radius: 10px;
+            width: fit-content;
+        }
+
+        .rating-score {
+            font-size: 48px;
+            font-weight: bold;
+            color: #00FFFF;
+        }
+
+        .rating-stars {
+            color: #FFD700;
+            font-size: 24px;
+        }
+
+        .game-summary {
+            line-height: 1.8;
+            font-size: 16px;
+            color: #ddd;
+            margin: 30px 0;
+        }
+
+
+
+
+        .rate-section {
+            background: #1a1a1a;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+
+        .rate-section h3 {
+            color: #FF00FF;
+            margin-top: 0;
+        }
+
+        .star-rating {
+            display: flex;
+            gap: 10px;
+            font-size: 36px;
+            cursor: pointer;
+        }
+
+        .star {
+            color: #333;
+            transition: color 0.2s;
+        }
+
+        .star:hover,
+        .star.active {
+            color: #FFD700;
+        }
+
+        .submit-rating {
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #FF00FF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .submit-rating:hover {
+            background: #CC00CC;
+        }
+
+
+
+
+        .reviews-section {
+            margin-top: 50px;
+        }
+
+        .reviews-section h2 {
+            color: #FF00FF;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .review-card {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .review-author {
+            font-weight: bold;
+            color: #00FFFF;
+            font-size: 18px;
+        }
+
+        .review-date {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .review-rating {
+            color: #FFD700;
+            font-size: 18px;
+        }
+
+        .review-text {
+            color: #ddd;
+            line-height: 1.6;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .back-button:hover {
+            background: #555;
+        }
+
+        body {
+            background-color: #2C2F33;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar-color {
+            background-color: #0D0D0D;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-sm navbar-dark bg navbar-color">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"> <img src="images/navbarlogo.png" alt="" width="200"> </a>
+            <!--Aquí está pa que modifiquen el logo -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-target="navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Mi cuenta</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Registrarse</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Iniciar sesión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#footer">Acerca de nosotros</a>
+                    </li>
+                </ul>
+                <span class="botonBusqueda">
+                    <form class="d-flex" role="search" form action="pagina_busqueda.html">
+                        <button class="btn btn-outline-success" type="submit">Buscar juegos</button>
+                    </form>
+                </span>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    <div class="detail-container">
+        <a href="pagina_busqueda.html" class="back-button">← Volver</a> 
+
+        <div class="game-header">
+            <div class="game-cover">
+                <img id="gameCover" src="" alt="Portada del juego">
+            </div>
+
+            <div class="game-info">
+                <h1 class="game-title" id="gameTitle">Cargando...</h1>
+                <div class="game-meta" id="gameMeta"></div>
+
+                <div class="game-rating">
+                    <div class="rating-score" id="ratingScore">--</div>
+                    <div>
+                        <div class="rating-stars" id="ratingStars">★★★★★</div>
+                        <div style="color: #666; font-size: 14px;">Calificación promedio</div>
+                    </div>
+                </div>
+
+                <div class="game-summary" id="gameSummary">
+                    Cargando descripción...
+                </div>
+            </div>
+        </div>
+
+
+        <div class="rate-section">
+            <h3>Califica este juego</h3>
+            <div class="star-rating" id="userRating">
+                <span class="star" data-rating="1">★</span>
+                <span class="star" data-rating="2">★</span>
+                <span class="star" data-rating="3">★</span>
+                <span class="star" data-rating="4">★</span>
+                <span class="star" data-rating="5">★</span>
+            </div>
+            <button class="submit-rating" onclick="submitRating()">Enviar Calificación</button>
+        </div>
+
+        <!-- Sección de reseñas -->
+        <div class="reviews-section">
+            <h2>Reseñas de la comunidad</h2>
+
+            <!-- Formulario para escribir reseña -->
+            <div class="write-review-section">
+                <h3 class="text-info mb-3">Escribe tu reseña</h3>
+
+                <div class="review-form"> 
+
+                    <div class="mb-3">
+                        <textarea class="form-control bg-dark text-light border-secondary" id="reviewText"
+                            placeholder="Escribe tu opinión sobre el juego..." rows="5" maxlength="1000"></textarea>
+                    </div>
+
+                    <button class="btn btn-info text-dark fw-bold" onclick="submitReview()">
+                        Publicar Reseña
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="review-text">
+                Esta es una reseña de ejemplo. Aquí irán las opiniones de los usuarios sobre el juego.
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+
+    <script src="juego.js"></script>
+</body>
+
+</html>

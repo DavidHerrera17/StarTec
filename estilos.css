@@ -1,0 +1,131 @@
+
+.navbar-color{
+    background-color: #0D0D0D;
+}
+
+
+#ribbon{
+    background-color: #0D0D0D ;
+    background-image: repeating-linear-gradient(45deg, transparent, transparent 25px, #00FFFF 25px, #00FFFF 40px);
+}
+
+
+#ribbon::after{
+    content: '';
+    background-color: transparent;
+    display: block;
+    height: 20px;
+    width: 50%;
+    margin: 0 auto;
+    position: relative;
+    left: auto;
+    margin-top: -40px;
+}
+
+
+
+#separator-ribbon{
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+}
+
+#separator-ribbon .content{
+    width: 150%;
+    height: 150px;
+
+}
+
+
+
+#birthday{
+    background-color:#0D0D0D  ;
+    position: relative;
+    margin-top: -20px;
+    z-index: 10;
+    box-shadow: 0 0 10px #00FFFF;
+}
+
+#birthday img{
+    position: relative;
+    margin-top: -30px;
+}
+
+.text-shadow{
+    text-shadow: 0 3px 3px rgba(0, 0, 0, 0.6);
+}
+
+
+
+.card-border{
+    border: solid 10px white;
+    border:-radius 20px;
+    overflow: hidden;
+    transition: all ease-out 0.2s;
+}
+
+.card-border:hover{
+    transform: scale(1.05); /* Cuando pongamos el cursor encima va a crecer */
+}
+
+#cards{
+    background: rgb(255, 255, 255);
+    background: #0d0d0d; /* Aquí que vaya un degradado */
+    color: #FF00FF;
+}
+
+.footer-color{
+    background-color: #2C2F33;
+    color: #FF00FF;
+}
+
+/* 
+  Contenedor para la barra de búsqueda y el botón.
+  Usamos flexbox para alinearlos perfectamente.
+*/
+.search-wrapper {
+    display: flex;       /* Alinea el input y el botón en una fila */
+    margin-bottom: 30px; /* Espacio debajo de la barra de búsqueda */
+    margin-top: 30px;    /* Espacio encima de la barra de búsqueda */
+}
+
+/* 
+  Estilo para el CAMPO DE BÚSQUEDA (input) 
+*/
+.search-wrapper input {
+    flex-grow: 1;           /* Hace que el input ocupe todo el espacio disponible */
+    background-color: #1a1a1a; /* Fondo oscuro, pero no negro total */
+    color: #FFFFFF;           /* Texto blanco */
+    border: 2px solid #2C2F33; /* Borde que coincide con tus contenedores de juego */
+    padding: 15px;            /* Más espacio interno */
+    font-size: 16px;
+    border-radius: 5px 0 0 5px; /* Redondea la esquina izquierda */
+    outline: none;            /* Quita el borde azul de Chrome al hacer clic */
+}
+
+/* 
+  Estilo para el BOTÓN DE BÚSQUEDA 
+*/
+.search-wrapper button {
+    background-color: #00FFFF; /* El color cian de tus rayas */
+    color: #0D0D0D;           /* Texto negro para que contraste */
+    border: none;
+    padding: 0 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;          /* Muestra una mano al pasar el ratón */
+    border-radius: 0 5px 5px 0; /* Redondea la esquina derecha */
+    transition: background-color 0.2s; /* Transición suave */
+}
+
+.search-wrapper button:hover {
+    background-color: #00b8b8; /* Un cian un poco más oscuro al pasar el ratón */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
